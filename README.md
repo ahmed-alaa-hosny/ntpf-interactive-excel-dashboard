@@ -4,6 +4,10 @@ Independent portfolio learning exercise using public data. Not employer work. No
 
 **Source:** National Treatment Purchase Fund (NTPF) Open Data, "OP Waiting List by Hospital 2026" and "by Speciality 2026", 10 month-end snapshots (29 Jan to 29 Oct 2026). https://www.ntpf.ie/waiting-list-data/open-data/
 
+![dashboard preview](dashboard_preview.png)
+
+*Preview redrawn from the same source data. The workbook itself has the live drop-downs.*
+
 ## What it is
 One Excel workbook, `NTPF_Interactive_Dashboard.xlsx`, with a Dashboard sheet. Pick the month, adult or child list, a hospital and a specialty from drop-downs (yellow cells). Cards and two charts update:
 - people waiting, people waiting 12+ months, and the 12+ month share, for the hospital view and the specialty view
